@@ -1,0 +1,8 @@
+{
+  "about": "Models that passed the AuroSkydive benchmark (item 395). auroskydive models marks them 'tested with AuroSkydive'. Add an id only after it passes the benchmark.",
+  "updated": "2026-12-15",
+  "models": {
+    "openrouter": [],
+    "vercel": []
+  }
+}

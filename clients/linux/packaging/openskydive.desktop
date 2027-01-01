@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=AuroSkydive
+Comment=Control desktop tasks with AuroSkydive
+Exec=AppRun desktop
+Icon=auroskydive
+Terminal=false
+Categories=Utility;
